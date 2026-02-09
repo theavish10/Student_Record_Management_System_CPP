@@ -38,7 +38,4 @@ The system provides secure **user login** and allows efficient management of stu
   - Conditional Statements
   - Loops
 
----
-
-## 📂 Project Structure
 
